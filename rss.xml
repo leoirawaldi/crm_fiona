@@ -1,0 +1,19 @@
+<?xml version="1.0"?> 
+  <rss version="2.0"><channel> 
+				<title>Toko Fiona Parfume Kisaran</title> 
+				<link>http://localhost/crm_fiona</link> 
+				<image>
+				<url>http://localhost/crm_fiona/img_logo/logo 3.png</url>
+				<link></link>
+				<width>100</width>
+				<height>35</height>
+				</image>
+				<language>id-id</language><item>
+                 <title>lalabiang</title>
+                 <link>http://localhost/crm_fiona/produk-291-lalabiang.html</link>
+                 <description> ...</description>
+                 </item><item>
+                 <title>jangan pernah katakan bahwa</title>
+                 <link>http://localhost/crm_fiona/produk-290-jangan-pernah-katakan-bahwa.html</link>
+                 <description> ...</description>
+                 </item></channel></rss>

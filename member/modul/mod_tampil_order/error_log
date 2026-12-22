@@ -1,0 +1,126 @@
+[30-Mar-2021 22:48:00 Asia/Jakarta] PHP Notice:  Use of undefined constant module - assumed 'module' in /home/lastfree/public_html/dilla/member/modul/mod_tampil_order/aksi_tampil_order.php on line 51
+[30-Mar-2021 22:48:00 Asia/Jakarta] PHP Notice:  Use of undefined constant act - assumed 'act' in /home/lastfree/public_html/dilla/member/modul/mod_tampil_order/aksi_tampil_order.php on line 52
+[30-Mar-2021 22:48:00 Asia/Jakarta] PHP Notice:  Use of undefined constant noorder - assumed 'noorder' in /home/lastfree/public_html/dilla/member/modul/mod_tampil_order/aksi_tampil_order.php on line 56
+[30-Mar-2021 22:48:00 Asia/Jakarta] PHP Notice:  Use of undefined constant tglbayar - assumed 'tglbayar' in /home/lastfree/public_html/dilla/member/modul/mod_tampil_order/aksi_tampil_order.php on line 56
+[30-Mar-2021 22:48:00 Asia/Jakarta] PHP Notice:  Use of undefined constant besarbayar - assumed 'besarbayar' in /home/lastfree/public_html/dilla/member/modul/mod_tampil_order/aksi_tampil_order.php on line 56
+[30-Mar-2021 22:48:00 Asia/Jakarta] PHP Notice:  Use of undefined constant namabank - assumed 'namabank' in /home/lastfree/public_html/dilla/member/modul/mod_tampil_order/aksi_tampil_order.php on line 56
+[30-Mar-2021 22:48:00 Asia/Jakarta] PHP Notice:  Use of undefined constant norekening - assumed 'norekening' in /home/lastfree/public_html/dilla/member/modul/mod_tampil_order/aksi_tampil_order.php on line 56
+[30-Mar-2021 22:48:00 Asia/Jakarta] PHP Notice:  Use of undefined constant nama - assumed 'nama' in /home/lastfree/public_html/dilla/member/modul/mod_tampil_order/aksi_tampil_order.php on line 56
+[30-Mar-2021 22:48:01 Asia/Jakarta] PHP Notice:  Undefined index: alamat_kirim in /home/lastfree/public_html/dilla/member/modul/mod_tampil_order/aksi_tampil_order.php on line 79
+[31-Mar-2021 09:35:17 Asia/Jakarta] PHP Notice:  Use of undefined constant module - assumed 'module' in /home/lastfree/public_html/dilla/member/modul/mod_tampil_order/aksi_tampil_order.php on line 51
+[31-Mar-2021 09:35:17 Asia/Jakarta] PHP Notice:  Use of undefined constant act - assumed 'act' in /home/lastfree/public_html/dilla/member/modul/mod_tampil_order/aksi_tampil_order.php on line 52
+[31-Mar-2021 09:35:17 Asia/Jakarta] PHP Notice:  Use of undefined constant noorder - assumed 'noorder' in /home/lastfree/public_html/dilla/member/modul/mod_tampil_order/aksi_tampil_order.php on line 56
+[31-Mar-2021 09:35:17 Asia/Jakarta] PHP Notice:  Use of undefined constant tglbayar - assumed 'tglbayar' in /home/lastfree/public_html/dilla/member/modul/mod_tampil_order/aksi_tampil_order.php on line 56
+[31-Mar-2021 09:35:17 Asia/Jakarta] PHP Notice:  Use of undefined constant besarbayar - assumed 'besarbayar' in /home/lastfree/public_html/dilla/member/modul/mod_tampil_order/aksi_tampil_order.php on line 56
+[31-Mar-2021 09:35:17 Asia/Jakarta] PHP Notice:  Use of undefined constant namabank - assumed 'namabank' in /home/lastfree/public_html/dilla/member/modul/mod_tampil_order/aksi_tampil_order.php on line 56
+[31-Mar-2021 09:35:17 Asia/Jakarta] PHP Notice:  Use of undefined constant norekening - assumed 'norekening' in /home/lastfree/public_html/dilla/member/modul/mod_tampil_order/aksi_tampil_order.php on line 56
+[31-Mar-2021 09:35:17 Asia/Jakarta] PHP Notice:  Use of undefined constant nama - assumed 'nama' in /home/lastfree/public_html/dilla/member/modul/mod_tampil_order/aksi_tampil_order.php on line 56
+[31-Mar-2021 09:35:17 Asia/Jakarta] PHP Notice:  Undefined index: alamat_kirim in /home/lastfree/public_html/dilla/member/modul/mod_tampil_order/aksi_tampil_order.php on line 79
+[04-Apr-2021 19:51:38 Asia/Jakarta] PHP Notice:  Use of undefined constant module - assumed 'module' in /home/lastfree/public_html/dilla/member/modul/mod_tampil_order/aksi_tampil_order.php on line 51
+[04-Apr-2021 19:51:38 Asia/Jakarta] PHP Notice:  Use of undefined constant act - assumed 'act' in /home/lastfree/public_html/dilla/member/modul/mod_tampil_order/aksi_tampil_order.php on line 52
+[04-Apr-2021 19:51:38 Asia/Jakarta] PHP Notice:  Use of undefined constant noorder - assumed 'noorder' in /home/lastfree/public_html/dilla/member/modul/mod_tampil_order/aksi_tampil_order.php on line 56
+[04-Apr-2021 19:51:38 Asia/Jakarta] PHP Notice:  Use of undefined constant tglbayar - assumed 'tglbayar' in /home/lastfree/public_html/dilla/member/modul/mod_tampil_order/aksi_tampil_order.php on line 56
+[04-Apr-2021 19:51:38 Asia/Jakarta] PHP Notice:  Use of undefined constant besarbayar - assumed 'besarbayar' in /home/lastfree/public_html/dilla/member/modul/mod_tampil_order/aksi_tampil_order.php on line 56
+[04-Apr-2021 19:51:38 Asia/Jakarta] PHP Notice:  Use of undefined constant namabank - assumed 'namabank' in /home/lastfree/public_html/dilla/member/modul/mod_tampil_order/aksi_tampil_order.php on line 56
+[04-Apr-2021 19:51:38 Asia/Jakarta] PHP Notice:  Use of undefined constant norekening - assumed 'norekening' in /home/lastfree/public_html/dilla/member/modul/mod_tampil_order/aksi_tampil_order.php on line 56
+[04-Apr-2021 19:51:38 Asia/Jakarta] PHP Notice:  Use of undefined constant nama - assumed 'nama' in /home/lastfree/public_html/dilla/member/modul/mod_tampil_order/aksi_tampil_order.php on line 56
+[04-Apr-2021 19:51:38 Asia/Jakarta] PHP Notice:  Undefined index: alamat_kirim in /home/lastfree/public_html/dilla/member/modul/mod_tampil_order/aksi_tampil_order.php on line 79
+[04-Apr-2021 19:51:44 Asia/Jakarta] PHP Notice:  Use of undefined constant module - assumed 'module' in /home/lastfree/public_html/dilla/member/modul/mod_tampil_order/aksi_tampil_order.php on line 51
+[04-Apr-2021 19:51:44 Asia/Jakarta] PHP Notice:  Use of undefined constant act - assumed 'act' in /home/lastfree/public_html/dilla/member/modul/mod_tampil_order/aksi_tampil_order.php on line 52
+[04-Apr-2021 19:51:44 Asia/Jakarta] PHP Notice:  Use of undefined constant noorder - assumed 'noorder' in /home/lastfree/public_html/dilla/member/modul/mod_tampil_order/aksi_tampil_order.php on line 56
+[04-Apr-2021 19:51:44 Asia/Jakarta] PHP Notice:  Use of undefined constant tglbayar - assumed 'tglbayar' in /home/lastfree/public_html/dilla/member/modul/mod_tampil_order/aksi_tampil_order.php on line 56
+[04-Apr-2021 19:51:44 Asia/Jakarta] PHP Notice:  Use of undefined constant besarbayar - assumed 'besarbayar' in /home/lastfree/public_html/dilla/member/modul/mod_tampil_order/aksi_tampil_order.php on line 56
+[04-Apr-2021 19:51:44 Asia/Jakarta] PHP Notice:  Use of undefined constant namabank - assumed 'namabank' in /home/lastfree/public_html/dilla/member/modul/mod_tampil_order/aksi_tampil_order.php on line 56
+[04-Apr-2021 19:51:44 Asia/Jakarta] PHP Notice:  Use of undefined constant norekening - assumed 'norekening' in /home/lastfree/public_html/dilla/member/modul/mod_tampil_order/aksi_tampil_order.php on line 56
+[04-Apr-2021 19:51:44 Asia/Jakarta] PHP Notice:  Use of undefined constant nama - assumed 'nama' in /home/lastfree/public_html/dilla/member/modul/mod_tampil_order/aksi_tampil_order.php on line 56
+[04-Apr-2021 19:51:44 Asia/Jakarta] PHP Notice:  Undefined index: alamat_kirim in /home/lastfree/public_html/dilla/member/modul/mod_tampil_order/aksi_tampil_order.php on line 79
+[09-Apr-2021 10:16:20 Asia/Jakarta] PHP Notice:  Use of undefined constant module - assumed 'module' in /home/lastfree/public_html/dilla/member/modul/mod_tampil_order/aksi_tampil_order.php on line 51
+[09-Apr-2021 10:16:20 Asia/Jakarta] PHP Notice:  Use of undefined constant act - assumed 'act' in /home/lastfree/public_html/dilla/member/modul/mod_tampil_order/aksi_tampil_order.php on line 52
+[09-Apr-2021 10:16:20 Asia/Jakarta] PHP Notice:  Use of undefined constant noorder - assumed 'noorder' in /home/lastfree/public_html/dilla/member/modul/mod_tampil_order/aksi_tampil_order.php on line 56
+[09-Apr-2021 10:16:20 Asia/Jakarta] PHP Notice:  Use of undefined constant tglbayar - assumed 'tglbayar' in /home/lastfree/public_html/dilla/member/modul/mod_tampil_order/aksi_tampil_order.php on line 56
+[09-Apr-2021 10:16:20 Asia/Jakarta] PHP Notice:  Use of undefined constant besarbayar - assumed 'besarbayar' in /home/lastfree/public_html/dilla/member/modul/mod_tampil_order/aksi_tampil_order.php on line 56
+[09-Apr-2021 10:16:20 Asia/Jakarta] PHP Notice:  Use of undefined constant namabank - assumed 'namabank' in /home/lastfree/public_html/dilla/member/modul/mod_tampil_order/aksi_tampil_order.php on line 56
+[09-Apr-2021 10:16:20 Asia/Jakarta] PHP Notice:  Use of undefined constant norekening - assumed 'norekening' in /home/lastfree/public_html/dilla/member/modul/mod_tampil_order/aksi_tampil_order.php on line 56
+[09-Apr-2021 10:16:20 Asia/Jakarta] PHP Notice:  Use of undefined constant nama - assumed 'nama' in /home/lastfree/public_html/dilla/member/modul/mod_tampil_order/aksi_tampil_order.php on line 56
+[09-Apr-2021 10:16:21 Asia/Jakarta] PHP Notice:  Undefined index: alamat_kirim in /home/lastfree/public_html/dilla/member/modul/mod_tampil_order/aksi_tampil_order.php on line 79
+[15-Apr-2021 13:43:30 Asia/Jakarta] PHP Notice:  Use of undefined constant module - assumed 'module' in /home/lastfree/public_html/dilla/member/modul/mod_tampil_order/aksi_tampil_order.php on line 51
+[15-Apr-2021 13:43:30 Asia/Jakarta] PHP Notice:  Use of undefined constant act - assumed 'act' in /home/lastfree/public_html/dilla/member/modul/mod_tampil_order/aksi_tampil_order.php on line 52
+[15-Apr-2021 13:43:30 Asia/Jakarta] PHP Notice:  Use of undefined constant noorder - assumed 'noorder' in /home/lastfree/public_html/dilla/member/modul/mod_tampil_order/aksi_tampil_order.php on line 56
+[15-Apr-2021 13:43:30 Asia/Jakarta] PHP Notice:  Use of undefined constant tglbayar - assumed 'tglbayar' in /home/lastfree/public_html/dilla/member/modul/mod_tampil_order/aksi_tampil_order.php on line 56
+[15-Apr-2021 13:43:30 Asia/Jakarta] PHP Notice:  Use of undefined constant besarbayar - assumed 'besarbayar' in /home/lastfree/public_html/dilla/member/modul/mod_tampil_order/aksi_tampil_order.php on line 56
+[15-Apr-2021 13:43:30 Asia/Jakarta] PHP Notice:  Use of undefined constant namabank - assumed 'namabank' in /home/lastfree/public_html/dilla/member/modul/mod_tampil_order/aksi_tampil_order.php on line 56
+[15-Apr-2021 13:43:30 Asia/Jakarta] PHP Notice:  Use of undefined constant norekening - assumed 'norekening' in /home/lastfree/public_html/dilla/member/modul/mod_tampil_order/aksi_tampil_order.php on line 56
+[15-Apr-2021 13:43:30 Asia/Jakarta] PHP Notice:  Use of undefined constant nama - assumed 'nama' in /home/lastfree/public_html/dilla/member/modul/mod_tampil_order/aksi_tampil_order.php on line 56
+[15-Apr-2021 13:43:31 Asia/Jakarta] PHP Notice:  Undefined index: alamat_kirim in /home/lastfree/public_html/dilla/member/modul/mod_tampil_order/aksi_tampil_order.php on line 79
+[15-Apr-2021 13:43:38 Asia/Jakarta] PHP Notice:  Use of undefined constant module - assumed 'module' in /home/lastfree/public_html/dilla/member/modul/mod_tampil_order/aksi_tampil_order.php on line 51
+[15-Apr-2021 13:43:38 Asia/Jakarta] PHP Notice:  Use of undefined constant act - assumed 'act' in /home/lastfree/public_html/dilla/member/modul/mod_tampil_order/aksi_tampil_order.php on line 52
+[15-Apr-2021 13:43:38 Asia/Jakarta] PHP Notice:  Use of undefined constant noorder - assumed 'noorder' in /home/lastfree/public_html/dilla/member/modul/mod_tampil_order/aksi_tampil_order.php on line 56
+[15-Apr-2021 13:43:38 Asia/Jakarta] PHP Notice:  Use of undefined constant tglbayar - assumed 'tglbayar' in /home/lastfree/public_html/dilla/member/modul/mod_tampil_order/aksi_tampil_order.php on line 56
+[15-Apr-2021 13:43:38 Asia/Jakarta] PHP Notice:  Use of undefined constant besarbayar - assumed 'besarbayar' in /home/lastfree/public_html/dilla/member/modul/mod_tampil_order/aksi_tampil_order.php on line 56
+[15-Apr-2021 13:43:38 Asia/Jakarta] PHP Notice:  Use of undefined constant namabank - assumed 'namabank' in /home/lastfree/public_html/dilla/member/modul/mod_tampil_order/aksi_tampil_order.php on line 56
+[15-Apr-2021 13:43:38 Asia/Jakarta] PHP Notice:  Use of undefined constant norekening - assumed 'norekening' in /home/lastfree/public_html/dilla/member/modul/mod_tampil_order/aksi_tampil_order.php on line 56
+[15-Apr-2021 13:43:38 Asia/Jakarta] PHP Notice:  Use of undefined constant nama - assumed 'nama' in /home/lastfree/public_html/dilla/member/modul/mod_tampil_order/aksi_tampil_order.php on line 56
+[15-Apr-2021 13:43:39 Asia/Jakarta] PHP Notice:  Undefined index: alamat_kirim in /home/lastfree/public_html/dilla/member/modul/mod_tampil_order/aksi_tampil_order.php on line 79
+[18-Apr-2021 12:02:33 Asia/Jakarta] PHP Notice:  Use of undefined constant module - assumed 'module' in /home/lastfree/public_html/dilla/member/modul/mod_tampil_order/aksi_tampil_order.php on line 51
+[18-Apr-2021 12:02:33 Asia/Jakarta] PHP Notice:  Use of undefined constant act - assumed 'act' in /home/lastfree/public_html/dilla/member/modul/mod_tampil_order/aksi_tampil_order.php on line 52
+[18-Apr-2021 12:02:33 Asia/Jakarta] PHP Notice:  Use of undefined constant noorder - assumed 'noorder' in /home/lastfree/public_html/dilla/member/modul/mod_tampil_order/aksi_tampil_order.php on line 56
+[18-Apr-2021 12:02:33 Asia/Jakarta] PHP Notice:  Use of undefined constant tglbayar - assumed 'tglbayar' in /home/lastfree/public_html/dilla/member/modul/mod_tampil_order/aksi_tampil_order.php on line 56
+[18-Apr-2021 12:02:33 Asia/Jakarta] PHP Notice:  Use of undefined constant besarbayar - assumed 'besarbayar' in /home/lastfree/public_html/dilla/member/modul/mod_tampil_order/aksi_tampil_order.php on line 56
+[18-Apr-2021 12:02:33 Asia/Jakarta] PHP Notice:  Use of undefined constant namabank - assumed 'namabank' in /home/lastfree/public_html/dilla/member/modul/mod_tampil_order/aksi_tampil_order.php on line 56
+[18-Apr-2021 12:02:33 Asia/Jakarta] PHP Notice:  Use of undefined constant norekening - assumed 'norekening' in /home/lastfree/public_html/dilla/member/modul/mod_tampil_order/aksi_tampil_order.php on line 56
+[18-Apr-2021 12:02:33 Asia/Jakarta] PHP Notice:  Use of undefined constant nama - assumed 'nama' in /home/lastfree/public_html/dilla/member/modul/mod_tampil_order/aksi_tampil_order.php on line 56
+[18-Apr-2021 12:02:34 Asia/Jakarta] PHP Notice:  Undefined index: alamat_kirim in /home/lastfree/public_html/dilla/member/modul/mod_tampil_order/aksi_tampil_order.php on line 79
+[20-Apr-2021 05:24:30 Asia/Jakarta] PHP Notice:  Use of undefined constant module - assumed 'module' in /home/lastfree/public_html/dilla/member/modul/mod_tampil_order/aksi_tampil_order.php on line 51
+[20-Apr-2021 05:24:30 Asia/Jakarta] PHP Notice:  Use of undefined constant act - assumed 'act' in /home/lastfree/public_html/dilla/member/modul/mod_tampil_order/aksi_tampil_order.php on line 52
+[20-Apr-2021 05:24:30 Asia/Jakarta] PHP Notice:  Use of undefined constant noorder - assumed 'noorder' in /home/lastfree/public_html/dilla/member/modul/mod_tampil_order/aksi_tampil_order.php on line 56
+[20-Apr-2021 05:24:30 Asia/Jakarta] PHP Notice:  Use of undefined constant tglbayar - assumed 'tglbayar' in /home/lastfree/public_html/dilla/member/modul/mod_tampil_order/aksi_tampil_order.php on line 56
+[20-Apr-2021 05:24:30 Asia/Jakarta] PHP Notice:  Use of undefined constant besarbayar - assumed 'besarbayar' in /home/lastfree/public_html/dilla/member/modul/mod_tampil_order/aksi_tampil_order.php on line 56
+[20-Apr-2021 05:24:30 Asia/Jakarta] PHP Notice:  Use of undefined constant namabank - assumed 'namabank' in /home/lastfree/public_html/dilla/member/modul/mod_tampil_order/aksi_tampil_order.php on line 56
+[20-Apr-2021 05:24:30 Asia/Jakarta] PHP Notice:  Use of undefined constant norekening - assumed 'norekening' in /home/lastfree/public_html/dilla/member/modul/mod_tampil_order/aksi_tampil_order.php on line 56
+[20-Apr-2021 05:24:30 Asia/Jakarta] PHP Notice:  Use of undefined constant nama - assumed 'nama' in /home/lastfree/public_html/dilla/member/modul/mod_tampil_order/aksi_tampil_order.php on line 56
+[20-Apr-2021 05:24:31 Asia/Jakarta] PHP Notice:  Undefined index: alamat_kirim in /home/lastfree/public_html/dilla/member/modul/mod_tampil_order/aksi_tampil_order.php on line 79
+[20-Apr-2021 05:24:32 Asia/Jakarta] PHP Notice:  Use of undefined constant module - assumed 'module' in /home/lastfree/public_html/dilla/member/modul/mod_tampil_order/aksi_tampil_order.php on line 51
+[20-Apr-2021 05:24:32 Asia/Jakarta] PHP Notice:  Use of undefined constant act - assumed 'act' in /home/lastfree/public_html/dilla/member/modul/mod_tampil_order/aksi_tampil_order.php on line 52
+[20-Apr-2021 05:24:32 Asia/Jakarta] PHP Notice:  Use of undefined constant noorder - assumed 'noorder' in /home/lastfree/public_html/dilla/member/modul/mod_tampil_order/aksi_tampil_order.php on line 56
+[20-Apr-2021 05:24:32 Asia/Jakarta] PHP Notice:  Use of undefined constant tglbayar - assumed 'tglbayar' in /home/lastfree/public_html/dilla/member/modul/mod_tampil_order/aksi_tampil_order.php on line 56
+[20-Apr-2021 05:24:32 Asia/Jakarta] PHP Notice:  Use of undefined constant besarbayar - assumed 'besarbayar' in /home/lastfree/public_html/dilla/member/modul/mod_tampil_order/aksi_tampil_order.php on line 56
+[20-Apr-2021 05:24:32 Asia/Jakarta] PHP Notice:  Use of undefined constant namabank - assumed 'namabank' in /home/lastfree/public_html/dilla/member/modul/mod_tampil_order/aksi_tampil_order.php on line 56
+[20-Apr-2021 05:24:32 Asia/Jakarta] PHP Notice:  Use of undefined constant norekening - assumed 'norekening' in /home/lastfree/public_html/dilla/member/modul/mod_tampil_order/aksi_tampil_order.php on line 56
+[20-Apr-2021 05:24:32 Asia/Jakarta] PHP Notice:  Use of undefined constant nama - assumed 'nama' in /home/lastfree/public_html/dilla/member/modul/mod_tampil_order/aksi_tampil_order.php on line 56
+[20-Apr-2021 05:24:33 Asia/Jakarta] PHP Notice:  Undefined index: alamat_kirim in /home/lastfree/public_html/dilla/member/modul/mod_tampil_order/aksi_tampil_order.php on line 79
+[21-Apr-2021 08:45:42 Asia/Jakarta] PHP Notice:  Use of undefined constant module - assumed 'module' in /home/lastfree/public_html/dilla/member/modul/mod_tampil_order/aksi_tampil_order.php on line 51
+[21-Apr-2021 08:45:42 Asia/Jakarta] PHP Notice:  Use of undefined constant act - assumed 'act' in /home/lastfree/public_html/dilla/member/modul/mod_tampil_order/aksi_tampil_order.php on line 52
+[21-Apr-2021 08:45:42 Asia/Jakarta] PHP Notice:  Use of undefined constant noorder - assumed 'noorder' in /home/lastfree/public_html/dilla/member/modul/mod_tampil_order/aksi_tampil_order.php on line 56
+[21-Apr-2021 08:45:42 Asia/Jakarta] PHP Notice:  Use of undefined constant tglbayar - assumed 'tglbayar' in /home/lastfree/public_html/dilla/member/modul/mod_tampil_order/aksi_tampil_order.php on line 56
+[21-Apr-2021 08:45:42 Asia/Jakarta] PHP Notice:  Use of undefined constant besarbayar - assumed 'besarbayar' in /home/lastfree/public_html/dilla/member/modul/mod_tampil_order/aksi_tampil_order.php on line 56
+[21-Apr-2021 08:45:42 Asia/Jakarta] PHP Notice:  Use of undefined constant namabank - assumed 'namabank' in /home/lastfree/public_html/dilla/member/modul/mod_tampil_order/aksi_tampil_order.php on line 56
+[21-Apr-2021 08:45:42 Asia/Jakarta] PHP Notice:  Use of undefined constant norekening - assumed 'norekening' in /home/lastfree/public_html/dilla/member/modul/mod_tampil_order/aksi_tampil_order.php on line 56
+[21-Apr-2021 08:45:42 Asia/Jakarta] PHP Notice:  Use of undefined constant nama - assumed 'nama' in /home/lastfree/public_html/dilla/member/modul/mod_tampil_order/aksi_tampil_order.php on line 56
+[21-Apr-2021 08:45:42 Asia/Jakarta] PHP Notice:  Undefined index: alamat_kirim in /home/lastfree/public_html/dilla/member/modul/mod_tampil_order/aksi_tampil_order.php on line 79
+[21-Apr-2021 10:15:15 Asia/Jakarta] PHP Notice:  Use of undefined constant module - assumed 'module' in /home/lastfree/public_html/dilla/member/modul/mod_tampil_order/aksi_tampil_order.php on line 51
+[21-Apr-2021 10:15:15 Asia/Jakarta] PHP Notice:  Use of undefined constant act - assumed 'act' in /home/lastfree/public_html/dilla/member/modul/mod_tampil_order/aksi_tampil_order.php on line 52
+[21-Apr-2021 10:15:15 Asia/Jakarta] PHP Notice:  Use of undefined constant noorder - assumed 'noorder' in /home/lastfree/public_html/dilla/member/modul/mod_tampil_order/aksi_tampil_order.php on line 56
+[21-Apr-2021 10:15:15 Asia/Jakarta] PHP Notice:  Use of undefined constant tglbayar - assumed 'tglbayar' in /home/lastfree/public_html/dilla/member/modul/mod_tampil_order/aksi_tampil_order.php on line 56
+[21-Apr-2021 10:15:15 Asia/Jakarta] PHP Notice:  Use of undefined constant besarbayar - assumed 'besarbayar' in /home/lastfree/public_html/dilla/member/modul/mod_tampil_order/aksi_tampil_order.php on line 56
+[21-Apr-2021 10:15:15 Asia/Jakarta] PHP Notice:  Use of undefined constant namabank - assumed 'namabank' in /home/lastfree/public_html/dilla/member/modul/mod_tampil_order/aksi_tampil_order.php on line 56
+[21-Apr-2021 10:15:15 Asia/Jakarta] PHP Notice:  Use of undefined constant norekening - assumed 'norekening' in /home/lastfree/public_html/dilla/member/modul/mod_tampil_order/aksi_tampil_order.php on line 56
+[21-Apr-2021 10:15:15 Asia/Jakarta] PHP Notice:  Use of undefined constant nama - assumed 'nama' in /home/lastfree/public_html/dilla/member/modul/mod_tampil_order/aksi_tampil_order.php on line 56
+[21-Apr-2021 10:15:16 Asia/Jakarta] PHP Notice:  Undefined index: alamat_kirim in /home/lastfree/public_html/dilla/member/modul/mod_tampil_order/aksi_tampil_order.php on line 79
+[21-Apr-2021 11:49:35 Asia/Jakarta] PHP Notice:  Use of undefined constant module - assumed 'module' in /home/lastfree/public_html/dilla/member/modul/mod_tampil_order/aksi_tampil_order.php on line 51
+[21-Apr-2021 11:49:35 Asia/Jakarta] PHP Notice:  Use of undefined constant act - assumed 'act' in /home/lastfree/public_html/dilla/member/modul/mod_tampil_order/aksi_tampil_order.php on line 52
+[21-Apr-2021 11:49:35 Asia/Jakarta] PHP Notice:  Use of undefined constant noorder - assumed 'noorder' in /home/lastfree/public_html/dilla/member/modul/mod_tampil_order/aksi_tampil_order.php on line 56
+[21-Apr-2021 11:49:35 Asia/Jakarta] PHP Notice:  Use of undefined constant tglbayar - assumed 'tglbayar' in /home/lastfree/public_html/dilla/member/modul/mod_tampil_order/aksi_tampil_order.php on line 56
+[21-Apr-2021 11:49:35 Asia/Jakarta] PHP Notice:  Use of undefined constant besarbayar - assumed 'besarbayar' in /home/lastfree/public_html/dilla/member/modul/mod_tampil_order/aksi_tampil_order.php on line 56
+[21-Apr-2021 11:49:35 Asia/Jakarta] PHP Notice:  Use of undefined constant namabank - assumed 'namabank' in /home/lastfree/public_html/dilla/member/modul/mod_tampil_order/aksi_tampil_order.php on line 56
+[21-Apr-2021 11:49:35 Asia/Jakarta] PHP Notice:  Use of undefined constant norekening - assumed 'norekening' in /home/lastfree/public_html/dilla/member/modul/mod_tampil_order/aksi_tampil_order.php on line 56
+[21-Apr-2021 11:49:35 Asia/Jakarta] PHP Notice:  Use of undefined constant nama - assumed 'nama' in /home/lastfree/public_html/dilla/member/modul/mod_tampil_order/aksi_tampil_order.php on line 56
+[21-Apr-2021 11:49:35 Asia/Jakarta] PHP Notice:  Undefined index: alamat_kirim in /home/lastfree/public_html/dilla/member/modul/mod_tampil_order/aksi_tampil_order.php on line 79
+[21-Apr-2021 12:11:31 Asia/Jakarta] PHP Notice:  Use of undefined constant module - assumed 'module' in /home/lastfree/public_html/dilla/member/modul/mod_tampil_order/aksi_tampil_order.php on line 51
+[21-Apr-2021 12:11:31 Asia/Jakarta] PHP Notice:  Use of undefined constant act - assumed 'act' in /home/lastfree/public_html/dilla/member/modul/mod_tampil_order/aksi_tampil_order.php on line 52
+[21-Apr-2021 12:11:31 Asia/Jakarta] PHP Notice:  Use of undefined constant noorder - assumed 'noorder' in /home/lastfree/public_html/dilla/member/modul/mod_tampil_order/aksi_tampil_order.php on line 56
+[21-Apr-2021 12:11:31 Asia/Jakarta] PHP Notice:  Use of undefined constant tglbayar - assumed 'tglbayar' in /home/lastfree/public_html/dilla/member/modul/mod_tampil_order/aksi_tampil_order.php on line 56
+[21-Apr-2021 12:11:31 Asia/Jakarta] PHP Notice:  Use of undefined constant besarbayar - assumed 'besarbayar' in /home/lastfree/public_html/dilla/member/modul/mod_tampil_order/aksi_tampil_order.php on line 56
+[21-Apr-2021 12:11:31 Asia/Jakarta] PHP Notice:  Use of undefined constant namabank - assumed 'namabank' in /home/lastfree/public_html/dilla/member/modul/mod_tampil_order/aksi_tampil_order.php on line 56
+[21-Apr-2021 12:11:31 Asia/Jakarta] PHP Notice:  Use of undefined constant norekening - assumed 'norekening' in /home/lastfree/public_html/dilla/member/modul/mod_tampil_order/aksi_tampil_order.php on line 56
+[21-Apr-2021 12:11:31 Asia/Jakarta] PHP Notice:  Use of undefined constant nama - assumed 'nama' in /home/lastfree/public_html/dilla/member/modul/mod_tampil_order/aksi_tampil_order.php on line 56
+[21-Apr-2021 12:11:31 Asia/Jakarta] PHP Notice:  Undefined index: alamat_kirim in /home/lastfree/public_html/dilla/member/modul/mod_tampil_order/aksi_tampil_order.php on line 79
